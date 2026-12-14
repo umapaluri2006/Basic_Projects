@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey</title>
+</head>
+<body>
+    <h1>Survey Form</h1>
+    <form id = 'form'>
+        <label for="name" id="name-label">Name:</label>
+        <input type="text" id="name" name = "name" placeholder ="Enter your name" required><br><br>
+        <label for="email" id="email-label">Email:</label>
+        <input type="email" id="email" name = "email" placeholder ="Enter your email" required><br><br>
+        <label for="age" id="age-label">Age:</label>
+        <input type = "number" id = "age" name = "age" placeholder ="Enter your age" min = "5" max = "80" required><br><br>
+
+        <label for="gender" id = "gender-label">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br><br>
+
+        <label for="language" id = "language-label">Programming Language:</label><br><br>
+        <input type="checkbox" id="javascript" name="language" value="javascript">
+        <label for="javascript">JavaScript</label><br><br>
+        <input type="checkbox" id="python" name="language" value="python">
+        <label for="python">Python</label><br><br>
+        <input type="checkbox" id="Java" name="language" value="Java">
+        <label for="Java" >Java</label><br><br>
+        <input type="checkbox" id="C++" name="language" value="C++">
+        <label for="C++" >C++</label><br><br>
+        <input type="checkbox" id="C#" name="language" value="C#">
+        <label for="C#" >C#</label><br><br>
+        <input type="checkbox" id="DBMS" name="language" value="DBMS">
+        <label for="DBMS" >DBMS</label><br><br>
+        <input type="checkbox" id="react" name="language" value="react">
+        <label for="react" >React</label><br><br>
+        <input type="checkbox" id="spring" name="language" value="spring">
+        <label for="spring" >Spring</label><br><br>
+
+        <label for="Role" id = "role-label">Role:</label>
+        <select id="role" name="role">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+            <option value="developer">Developer</option>
+            <option value="manager">Manager</option>
+            <option value="intern">Intern</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <label for="comments" id = "comments-label">Comments:</label><br><br>
+        <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your comments here..."></textarea><br><br>
+
+        <button type="submit" id="submit">Submit</button>
+    </form>
+</body>
+</html>
